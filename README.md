@@ -4,7 +4,7 @@ An n8n starter kit for a WhatsApp Business API AI agent where the compliance gua
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 **For you if** you are building a WhatsApp Business API agent in n8n for people who contacted you, and you want the 24-hour window, opt-in and send caps enforced before anything is sent.
 
